@@ -97,8 +97,17 @@ sealed partial class Panel
             "Product design.png", "Design Café.txt", "Design.xlsx" })
             File.WriteAllText(Path.Combine(root, file), "");
         var query = FileQuery.Parse("design")!;
+        // Verify child exclusions even when a test root itself is in the
+        // per-user temporary directory under AppData.
+        foreach (var hidden in new[] { ".private", "AppData" })
+        {
+            Directory.CreateDirectory(Path.Combine(root, hidden));
+            File.WriteAllText(Path.Combine(root, hidden, "Design hidden.txt"), "");
+        }
         var local = FileSearch.Local(query, [root], null, CancellationToken.None);
-        Assert(local.Rows.Length == 7 && local.Rows.Any(x => x.Kind == Kind.Folder), "local fallback");
+        report.WriteLine($"Fallback fixtures: {local.Rows.Length} names, {local.Rows.Count(x => x.Kind == Kind.Folder)} folders");
+        Assert(local.Rows.Length == 7 && local.Rows.Any(x => x.Kind == Kind.Folder)
+            && !local.Rows.Any(x => x.Name.Contains("hidden")), "local fallback");
         Assert(FileQuery.Parse("cafe DESIGN")!.Rank(local).Rows.Single().Name == "Design Café.txt", "accent and multiword");
         Assert(FileQuery.Parse("design notes")!.Rank(local).Rows.First().Name == "Design notes.pdf", "stem match");
         Assert(FileQuery.Parse(".pdf")!.Rank(local).Rows.Length == 1, "extension");

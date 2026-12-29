@@ -1,7 +1,6 @@
 using System.Data.OleDb;
 using System.Globalization;
 using System.Runtime.InteropServices;
-using System.Text;
 
 namespace Rayhoon;
 
@@ -156,8 +155,7 @@ sealed class FileSearch : IDisposable
 
     static Item? Result(string path, FileAttributes attributes)
     {
-        if (!Path.IsPathFullyQualified(path) || path.Contains(@"\.", StringComparison.Ordinal)
-            || path.Contains(@"\AppData\", StringComparison.OrdinalIgnoreCase) ||
+        if (!Path.IsPathFullyQualified(path) ||
             (attributes & (FileAttributes.Hidden | FileAttributes.System)) != 0) return null;
         return new(Path.GetFileName(path), path,
             attributes.HasFlag(FileAttributes.Directory) ? Kind.Folder : Kind.File, Path.GetDirectoryName(path) ?? "");
@@ -178,7 +176,10 @@ sealed class FileSearch : IDisposable
             {
                 token.ThrowIfCancellationRequested();
                 count++;
-                if (reader[0] is not string path) continue;
+                // Index scopes include the entire profile. The local walker
+                // instead checks each child below its explicit roots.
+                if (reader[0] is not string path || path.Contains(@"\.", StringComparison.Ordinal)
+                    || path.Contains(@"\AppData\", StringComparison.OrdinalIgnoreCase)) continue;
                 var flags = reader.IsDBNull(1) ? 0 : (FileAttributes)Convert.ToUInt32(reader[1]);
                 if (Result(path, flags) is not Item item) continue;
                 rows.Add(item);
@@ -216,7 +217,8 @@ sealed class FileSearch : IDisposable
                 {
                     token.ThrowIfCancellationRequested();
                     if (--budget <= 0 || Environment.TickCount64 >= until) break;
-                    if (f.Name.StartsWith('.')) continue;
+                    if (f.Name.StartsWith('.') || (f is DirectoryInfo &&
+                        f.Name.Equals("AppData", StringComparison.OrdinalIgnoreCase))) continue;
                     if (f is DirectoryInfo) queue.Enqueue(f.FullName);
                     if (!query.Matches(f.Name) || Result(f.FullName, f.Attributes) is not Item item) continue;
                     rows.Add((item, f.LastWriteTimeUtc));
