@@ -1,0 +1,60 @@
+name: Windows
+
+on:
+  push:
+    branches: [main]
+    paths: ['windows/**', 'core/**', '.github/workflows/windows.yml']
+  pull_request:
+    paths: ['windows/**', 'core/**', '.github/workflows/windows.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: windows-2025
+    timeout-minutes: 25
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+      DOTNET_NOLOGO: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: '10.0.x'
+      - name: Check Windows build tools
+        shell: pwsh
+        run: |
+          rustc --version
+          dotnet --version
+          if (!(Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) {
+            choco install innosetup --yes --no-progress
+          }
+      - name: Build, test and verify both packages
+        shell: pwsh
+        run: ./windows/build.ps1 -Package
+      - name: Save Windows test results
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Windows-checks
+          path: |
+            windows/.build/report/*.txt
+            windows/.build/report/*.png
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Save Windows installer and portable ZIP
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Rayhoon-Windows-x64
+          path: windows/dist/*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
