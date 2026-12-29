@@ -1,0 +1,44 @@
+Times in ms. Columns after label: count p50 p95 p99 max
+clean method 0 n=1000 432 0.0222 0.0297 0.0316 0.0661
+clean method 0 n=10000 10008 0.1695 0.2025 0.3456 3.3617
+unique tasks n 22 top1 20 top3 21 MRR 0.9318 first top1 chars -
+clean method 0 n=100000 432 1.6297 2.1051 3.3248 4.6879
+clean method 2 n=1000 432 0.0228 0.0305 0.0315 0.0398
+clean method 2 n=10000 10008 0.1715 0.2175 0.3419 13.0448
+unique tasks n 22 top1 20 top3 21 MRR 0.9318 first top1 chars -
+clean method 2 n=100000 432 1.6342 2.2841 3.2325 6.9908
+stress method 0 n=1000 432 0.0205 0.0253 0.0276 0.0357
+stress method 0 n=10000 10008 0.1596 0.1906 0.2068 1.8529
+unique tasks n 22 top1 10 top3 10 MRR 0.4545 first top1 chars -
+stress method 0 n=100000 432 1.5986 2.2162 4.1106 7.0237
+stress method 2 n=1000 432 0.0272 0.0346 0.0386 0.0504
+stress method 2 n=10000 10008 0.2040 0.2331 0.2572 5.9820
+unique tasks n 22 top1 21 top3 21 MRR 0.9545 first top1 chars -
+stress method 2 n=100000 432 2.1752 3.1662 4.6318 8.8842
+validate method 0 n=10000 500 0.1645 0.1935 0.2016 0.3278
+unique tasks n 500 top1 400 top3 400 MRR 0.8 first top1 chars -
+extra x n 100 top1 0 top3 0 MRR 0 first top1 chars -
+validate method 2 n=10000 500 0.3877 0.4240 0.4503 0.6630
+unique tasks n 500 top1 500 top3 500 MRR 1.0 first top1 chars -
+extra x n 100 top1 100 top3 100 MRR 1.0 first top1 chars -
+additional fixture 0 n 500 top1 201 top3 201 MRR 0.402 first top1 chars 2.09
+en n 200 top1 80 top3 80 MRR 0.4 first top1 chars 2.6
+fa n 100 top1 40 top3 40 MRR 0.4 first top1 chars 1.55
+fr n 100 top1 41 top3 41 MRR 0.41 first top1 chars 2.62
+ja n 100 top1 40 top3 40 MRR 0.4 first top1 chars 1.15
+extra n 100 top1 0 top3 0 MRR 0 first top1 chars 2.1
+missing n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.24
+substitute n 100 top1 0 top3 0 MRR 0 first top1 chars 1.89
+swap n 100 top1 1 top3 1 MRR 0.01 first top1 chars 1.94
+title n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.24
+additional fixture 2 n 500 top1 500 top3 500 MRR 1.0 first top1 chars 2.36
+en n 200 top1 200 top3 200 MRR 1.0 first top1 chars 2.85
+fa n 100 top1 100 top3 100 MRR 1.0 first top1 chars 1.55
+fr n 100 top1 100 top3 100 MRR 1.0 first top1 chars 3.41
+ja n 100 top1 100 top3 100 MRR 1.0 first top1 chars 1.15
+extra n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.35
+missing n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.26
+substitute n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.52
+swap n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.45
+title n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.24
+Replay [{'sequences': '10000', 'dispatches': '6000', 'cancellations': '4000'}]

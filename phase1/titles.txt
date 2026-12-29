@@ -1,0 +1,100 @@
+en|Messages
+en|Reminders
+en|Preview
+en|Dictionary
+en|Disk Utility
+en|Font Book
+en|QuickTime Player
+en|Keychain Access
+en|Freeform
+en|App Store
+en|Automator
+en|FaceTime
+en|GarageBand
+en|Keynote
+en|Numbers
+en|Pages
+en|Podcasts
+en|Photo Booth
+en|Shortcuts
+en|TextEdit
+en|Weather
+en|Voice Memos
+en|Time Machine
+en|Remote Desktop
+en|Console
+en|Color Picker
+en|Bluetooth Settings
+en|Sound Preferences
+en|Open Downloads
+en|Open Documents
+en|Open Desktop
+en|Show Clipboard
+en|Search Bookmarks
+en|Toggle WiFi
+en|Start Timer
+en|Stop Timer
+en|Copy Link
+en|Copy Path
+en|New Folder
+en|New Window
+fr|Météo
+fr|Musique
+fr|Dictionnaire
+fr|Réglages
+fr|Courrier
+fr|Calculatrice
+fr|Photothèque
+fr|Aperçu
+fr|Horloge
+fr|Téléchargements
+fr|Ouvrir dossier
+fr|Créer rappel
+fr|Copier le lien
+fr|Pièces jointes
+fr|Nouvelle fenêtre
+fr|Carnet personnel
+fr|Gestion des tâches
+fr|Éditeur de texte
+fr|Accès rapide
+fr|Économie énergie
+fa|ماشین حساب
+fa|تقویم فارسی
+fa|ویرایشگر متن
+fa|مدیریت فایل
+fa|تنظیمات سیستم
+fa|دفتر یادداشت
+fa|پخش موسیقی
+fa|مرورگر وب
+fa|پیام رسان
+fa|عکس های من
+fa|دفتر تلفن
+fa|فایل جدید
+fa|حافظه موقت
+fa|نمایش نقشه
+fa|تغییر زبان
+fa|نرم افزار
+fa|جستجوی سریع
+fa|آب و هوا
+fa|صدای سیستم
+fa|ذخیره تصویر
+ja|音楽再生
+ja|写真編集
+ja|地図検索
+ja|画像保存
+ja|画面録画
+ja|設定画面
+ja|時刻表示
+ja|日本語入力
+ja|新規作成
+ja|資料検索
+ja|連絡先一覧
+ja|電卓アプリ
+ja|天気予報
+ja|電子書籍
+ja|予定管理
+ja|通知設定
+ja|動画再生
+ja|音量調整
+ja|翻訳機能
+ja|文字入力

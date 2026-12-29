@@ -1,0 +1,15 @@
+visible=1 active=1 occlusion=8192
+render 1 5.995
+queue 1 6.577
+present 1 0.000
+render 1 76.502
+queue 1 77.124
+present 1 347855.332
+1,347855.332582,0.416892,70,0,32475008,47628288
+visible=1 active=0 occlusion=8192
+render 2 15.957
+queue 2 18.064
+present 2 0.000
+render 2 83.965
+queue 2 84.265
+present 2 0.000

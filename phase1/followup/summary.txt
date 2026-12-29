@@ -1,0 +1,80 @@
+Times in ms. Columns after label: count p50 p95 p99 max
+clean method 0 n=1000 432 0.0213 0.0275 0.0294 0.0314
+clean method 0 n=10000 10008 0.1690 0.2019 0.2127 0.5374
+unique tasks n 22 top1 20 top3 21 MRR 0.9318 first top1 chars -
+clean method 0 n=100000 432 1.5895 1.8524 1.9299 2.5414
+clean method 2 n=1000 432 0.0217 0.0293 0.0306 0.0322
+clean method 2 n=10000 10008 0.1711 0.2152 0.2497 0.2972
+unique tasks n 22 top1 20 top3 21 MRR 0.9318 first top1 chars -
+clean method 2 n=100000 432 1.5980 2.0990 2.1880 2.3177
+stress method 0 n=1000 432 0.0214 0.0267 0.0281 0.0320
+stress method 0 n=10000 10008 0.1699 0.2013 0.2153 0.5044
+unique tasks n 22 top1 10 top3 10 MRR 0.4545 first top1 chars -
+stress method 0 n=100000 432 1.5744 1.8928 1.9972 2.7689
+stress method 2 n=1000 432 0.0284 0.0362 0.0387 0.0510
+stress method 2 n=10000 10008 0.2236 0.2598 0.2749 0.5624
+unique tasks n 22 top1 21 top3 21 MRR 0.9545 first top1 chars -
+stress method 2 n=100000 432 2.1166 2.4353 2.8012 3.1228
+validate method 0 n=10000 500 0.1733 0.2048 0.2157 0.2210
+unique tasks n 500 top1 400 top3 400 MRR 0.8 first top1 chars -
+extra x n 100 top1 0 top3 0 MRR 0 first top1 chars -
+validate method 2 n=10000 500 0.3886 0.4346 0.4596 0.4850
+unique tasks n 500 top1 500 top3 500 MRR 1.0 first top1 chars -
+extra x n 100 top1 100 top3 100 MRR 1.0 first top1 chars -
+additional fixture 0 n 500 top1 201 top3 201 MRR 0.402 first top1 chars 2.09
+en n 200 top1 80 top3 80 MRR 0.4 first top1 chars 2.6
+fa n 100 top1 40 top3 40 MRR 0.4 first top1 chars 1.55
+fr n 100 top1 41 top3 41 MRR 0.41 first top1 chars 2.62
+ja n 100 top1 40 top3 40 MRR 0.4 first top1 chars 1.15
+extra n 100 top1 0 top3 0 MRR 0 first top1 chars 2.1
+missing n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.24
+substitute n 100 top1 0 top3 0 MRR 0 first top1 chars 1.89
+swap n 100 top1 1 top3 1 MRR 0.01 first top1 chars 1.94
+title n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.24
+additional fixture 2 n 500 top1 500 top3 500 MRR 1.0 first top1 chars 2.36
+en n 200 top1 200 top3 200 MRR 1.0 first top1 chars 2.85
+fa n 100 top1 100 top3 100 MRR 1.0 first top1 chars 1.55
+fr n 100 top1 100 top3 100 MRR 1.0 first top1 chars 3.41
+ja n 100 top1 100 top3 100 MRR 1.0 first top1 chars 1.15
+extra n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.35
+missing n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.26
+substitute n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.52
+swap n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.45
+title n 100 top1 100 top3 100 MRR 1.0 first top1 chars 2.24
+Replay [{'sequences': '10000', 'dispatches': '6000', 'cancellations': '4000'}]
+settle 1 99.4341 99.4341 - 99.4341
+timeouts 1 unfocused 0 incorrect 0
+frames-final 213 30.7380 48.8762 49.4271 60.6494
+timeouts 9787 unfocused 9788 incorrect 0
+over 33ms 35
+launch 100 190.4618 252.3928 359.9507 373.0530
+timeouts 0 unfocused 0 incorrect 0
+long 2 96.0801 99.3548 - 99.3548
+timeouts 1 unfocused 1 incorrect 0
+probe 5 88.6881 91.4220 - 91.4220
+timeouts 0 unfocused 0 incorrect 0
+restore 1 88.5753 88.5753 - 88.5753
+timeouts 2 unfocused 1 incorrect 0
+frames 10000 30.9299 32.7482 32.7712 80.5173
+timeouts 0 unfocused 8306 incorrect 0
+over 33ms 17
+targeted 1 91.5577 91.5577 - 91.5577
+timeouts 2 unfocused 1 incorrect 0
+cycles-final 939 76.8430 95.3060 109.7769 112.0133
+timeouts 61 unfocused 8 incorrect 0
+wake NO VALID SAMPLES
+timeouts 3 unfocused 1 incorrect 0
+idle.csv 0 footprint MiB 22.143
+idle.csv 1 footprint MiB 25.549
+idle.csv 2 footprint MiB 22.346
+idle.csv 60 footprint MiB 21.924
+idle.csv 660 footprint MiB 21.986
+idle.csv 1800 footprint MiB 21.986
+elapsed, core %, interrupt wake/s, package wake/s 600.0069559999974 0.006562590584366524 0.33499611627836 0.009999884068010747
+frames-final.mem 1 footprint MiB 26.783
+frames-final.mem 100 footprint MiB 27.549
+frames-final.mem 1000 footprint MiB 34.924
+frames-final.mem 10000 footprint MiB 31.83
+cycles-final.mem 1 footprint MiB 31.017
+cycles-final.mem 100 footprint MiB 32.502
+cycles-final.mem 1000 footprint MiB 46.033

@@ -1,0 +1,4 @@
+id,submit_ms,present_ms,focused,correct,elapsed_ms
+1,60.4178,99.3548,true,true,0.0000
+2,72.6521,96.0801,true,true,0.0000
+3,-1.0000,-1.0000,false,true,0.0000

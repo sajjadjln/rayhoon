@@ -1,0 +1,1001 @@
+language,id,kind,method,query,rank,keys
+en,200,title,0,messages,1,2
+en,200,title,2,messages,1,2
+en,200,missing,0,messges,1,2
+en,200,missing,2,messges,1,2
+en,200,swap,0,mesasges,0,2
+en,200,swap,2,mesasges,1,2
+en,200,substitute,0,messxges,0,2
+en,200,substitute,2,messxges,1,2
+en,200,extra,0,messaages,0,2
+en,200,extra,2,messaages,1,2
+en,201,title,0,reminders,1,1
+en,201,title,2,reminders,1,1
+en,201,missing,0,remiders,1,1
+en,201,missing,2,remiders,1,1
+en,201,swap,0,remniders,0,1
+en,201,swap,2,remniders,1,1
+en,201,substitute,0,remixders,0,1
+en,201,substitute,2,remixders,1,1
+en,201,extra,0,reminnders,0,1
+en,201,extra,2,reminnders,1,1
+en,202,title,0,preview,1,2
+en,202,title,2,preview,1,2
+en,202,missing,0,preiew,1,2
+en,202,missing,2,preiew,1,2
+en,202,swap,0,prveiew,0,2
+en,202,swap,2,prveiew,1,2
+en,202,substitute,0,prexiew,0,2
+en,202,substitute,2,prexiew,1,2
+en,202,extra,0,prevview,0,2
+en,202,extra,2,prevview,1,2
+en,203,title,0,dictionary,1,1
+en,203,title,2,dictionary,1,1
+en,203,missing,0,dictinary,1,1
+en,203,missing,2,dictinary,1,1
+en,203,swap,0,dictoinary,0,1
+en,203,swap,2,dictoinary,1,1
+en,203,substitute,0,dictixnary,0,1
+en,203,substitute,2,dictixnary,1,1
+en,203,extra,0,dictioonary,0,1
+en,203,extra,2,dictioonary,1,1
+en,204,title,0,disk utility,1,3
+en,204,title,2,disk utility,1,3
+en,204,missing,0,disk uility,1,3
+en,204,missing,2,disk uility,1,3
+en,204,swap,0,disk tuility,0,3
+en,204,swap,2,disk tuility,1,3
+en,204,substitute,0,disk uxility,0,3
+en,204,substitute,2,disk uxility,1,3
+en,204,extra,0,disk uttility,0,3
+en,204,extra,2,disk uttility,1,3
+en,205,title,0,font book,1,2
+en,205,title,2,font book,1,2
+en,205,missing,0,fontbook,1,2
+en,205,missing,2,fontbook,1,2
+en,205,swap,0,fon tbook,0,2
+en,205,swap,2,fon tbook,1,2
+en,205,substitute,0,fontxbook,0,2
+en,205,substitute,2,fontxbook,1,2
+en,205,extra,0,font  book,0,2
+en,205,extra,2,font  book,1,2
+en,206,title,0,quicktime player,1,1
+en,206,title,2,quicktime player,1,1
+en,206,missing,0,quicktim player,1,1
+en,206,missing,2,quicktim player,1,1
+en,206,swap,0,quicktiem player,0,1
+en,206,swap,2,quicktiem player,1,1
+en,206,substitute,0,quicktimx player,0,1
+en,206,substitute,2,quicktimx player,1,1
+en,206,extra,0,quicktimee player,0,1
+en,206,extra,2,quicktimee player,1,1
+en,207,title,0,keychain access,1,4
+en,207,title,2,keychain access,1,4
+en,207,missing,0,keychai access,1,4
+en,207,missing,2,keychai access,1,4
+en,207,swap,0,keychani access,0,4
+en,207,swap,2,keychani access,1,4
+en,207,substitute,0,keychaix access,0,4
+en,207,substitute,2,keychaix access,1,4
+en,207,extra,0,keychainn access,0,4
+en,207,extra,2,keychainn access,1,4
+en,208,title,0,freeform,1,1
+en,208,title,2,freeform,1,1
+en,208,missing,0,freeorm,1,1
+en,208,missing,2,freeorm,1,1
+en,208,swap,0,frefeorm,0,1
+en,208,swap,2,frefeorm,1,1
+en,208,substitute,0,freexorm,0,1
+en,208,substitute,2,freexorm,1,1
+en,208,extra,0,freefform,0,1
+en,208,extra,2,freefform,1,1
+en,209,title,0,app store,1,3
+en,209,title,2,app store,1,3
+en,209,missing,0,app tore,1,3
+en,209,missing,2,app tore,1,3
+en,209,swap,0,apps tore,0,3
+en,209,swap,2,apps tore,1,3
+en,209,substitute,0,app xtore,0,3
+en,209,substitute,2,app xtore,1,3
+en,209,extra,0,app sstore,0,3
+en,209,extra,2,app sstore,1,3
+en,210,title,0,automator,1,2
+en,210,title,2,automator,1,2
+en,210,missing,0,autoator,1,2
+en,210,missing,2,autoator,1,2
+en,210,swap,0,autmoator,0,2
+en,210,swap,2,autmoator,1,2
+en,210,substitute,0,autoxator,0,2
+en,210,substitute,2,autoxator,1,2
+en,210,extra,0,autommator,0,2
+en,210,extra,2,autommator,1,2
+en,211,title,0,facetime,1,2
+en,211,title,2,facetime,1,2
+en,211,missing,0,faceime,1,2
+en,211,missing,2,faceime,1,2
+en,211,swap,0,facteime,0,2
+en,211,swap,2,facteime,1,2
+en,211,substitute,0,facexime,0,2
+en,211,substitute,2,facexime,1,2
+en,211,extra,0,facettime,0,2
+en,211,extra,2,facettime,1,2
+en,212,title,0,garageband,1,1
+en,212,title,2,garageband,1,1
+en,212,missing,0,garagband,1,1
+en,212,missing,2,garagband,1,1
+en,212,swap,0,garaegband,0,1
+en,212,swap,2,garaegband,1,1
+en,212,substitute,0,garagxband,0,1
+en,212,substitute,2,garagxband,1,1
+en,212,extra,0,garageeband,0,1
+en,212,extra,2,garageeband,1,1
+en,213,title,0,keynote,1,1
+en,213,title,2,keynote,1,1
+en,213,missing,0,keyote,1,1
+en,213,missing,2,keyote,1,1
+en,213,swap,0,kenyote,0,1
+en,213,swap,2,kenyote,1,1
+en,213,substitute,0,keyxote,0,1
+en,213,substitute,2,keyxote,1,1
+en,213,extra,0,keynnote,0,1
+en,213,extra,2,keynnote,1,1
+en,214,title,0,numbers,1,2
+en,214,title,2,numbers,1,2
+en,214,missing,0,numers,1,2
+en,214,missing,2,numers,1,2
+en,214,swap,0,nubmers,0,2
+en,214,swap,2,nubmers,1,2
+en,214,substitute,0,numxers,0,2
+en,214,substitute,2,numxers,1,2
+en,214,extra,0,numbbers,0,2
+en,214,extra,2,numbbers,1,2
+en,215,title,0,pages,1,1
+en,215,title,2,pages,1,1
+en,215,missing,0,paes,1,1
+en,215,missing,2,paes,1,1
+en,215,swap,0,pgaes,0,1
+en,215,swap,2,pgaes,1,1
+en,215,substitute,0,paxes,0,1
+en,215,substitute,2,paxes,1,1
+en,215,extra,0,pagges,0,1
+en,215,extra,2,pagges,1,1
+en,216,title,0,podcasts,1,2
+en,216,title,2,podcasts,1,2
+en,216,missing,0,podcsts,1,2
+en,216,missing,2,podcsts,1,2
+en,216,swap,0,podacsts,0,2
+en,216,swap,2,podacsts,1,2
+en,216,substitute,0,podcxsts,0,2
+en,216,substitute,2,podcxsts,1,2
+en,216,extra,0,podcaasts,0,2
+en,216,extra,2,podcaasts,1,2
+en,217,title,0,photo booth,1,6
+en,217,title,2,photo booth,1,6
+en,217,missing,0,photobooth,1,6
+en,217,missing,2,photobooth,1,7
+en,217,swap,0,phot obooth,0,5
+en,217,swap,2,phot obooth,1,5
+en,217,substitute,0,photoxbooth,0,0
+en,217,substitute,2,photoxbooth,1,11
+en,217,extra,0,photo  booth,0,6
+en,217,extra,2,photo  booth,1,6
+en,218,title,0,shortcuts,1,2
+en,218,title,2,shortcuts,1,2
+en,218,missing,0,shorcuts,1,2
+en,218,missing,2,shorcuts,1,2
+en,218,swap,0,shotrcuts,0,2
+en,218,swap,2,shotrcuts,1,2
+en,218,substitute,0,shorxcuts,0,2
+en,218,substitute,2,shorxcuts,1,2
+en,218,extra,0,shorttcuts,0,2
+en,218,extra,2,shorttcuts,1,2
+en,219,title,0,textedit,1,3
+en,219,title,2,textedit,1,3
+en,219,missing,0,textdit,1,3
+en,219,missing,2,textdit,1,3
+en,219,swap,0,texetdit,0,3
+en,219,swap,2,texetdit,1,3
+en,219,substitute,0,textxdit,0,3
+en,219,substitute,2,textxdit,1,3
+en,219,extra,0,texteedit,0,3
+en,219,extra,2,texteedit,1,3
+en,220,title,0,weather,1,1
+en,220,title,2,weather,1,1
+en,220,missing,0,weaher,1,1
+en,220,missing,2,weaher,1,1
+en,220,swap,0,wetaher,0,1
+en,220,swap,2,wetaher,1,1
+en,220,substitute,0,weaxher,0,1
+en,220,substitute,2,weaxher,1,1
+en,220,extra,0,weatther,0,1
+en,220,extra,2,weatther,1,1
+en,221,title,0,voice memos,1,1
+en,221,title,2,voice memos,1,1
+en,221,missing,0,voicememos,1,1
+en,221,missing,2,voicememos,1,1
+en,221,swap,0,voic ememos,0,1
+en,221,swap,2,voic ememos,1,1
+en,221,substitute,0,voicexmemos,0,1
+en,221,substitute,2,voicexmemos,1,1
+en,221,extra,0,voice  memos,0,1
+en,221,extra,2,voice  memos,1,1
+en,222,title,0,time machine,1,2
+en,222,title,2,time machine,1,2
+en,222,missing,0,time mchine,1,2
+en,222,missing,2,time mchine,1,2
+en,222,swap,0,time amchine,0,2
+en,222,swap,2,time amchine,1,2
+en,222,substitute,0,time mxchine,0,2
+en,222,substitute,2,time mxchine,1,2
+en,222,extra,0,time maachine,0,2
+en,222,extra,2,time maachine,1,2
+en,223,title,0,remote desktop,1,4
+en,223,title,2,remote desktop,1,4
+en,223,missing,0,remote esktop,1,4
+en,223,missing,2,remote esktop,1,4
+en,223,swap,0,remoted esktop,0,4
+en,223,swap,2,remoted esktop,1,4
+en,223,substitute,0,remote xesktop,0,4
+en,223,substitute,2,remote xesktop,1,4
+en,223,extra,0,remote ddesktop,0,4
+en,223,extra,2,remote ddesktop,1,4
+en,224,title,0,console,1,2
+en,224,title,2,console,1,2
+en,224,missing,0,conole,1,2
+en,224,missing,2,conole,1,2
+en,224,swap,0,cosnole,0,2
+en,224,swap,2,cosnole,1,2
+en,224,substitute,0,conxole,0,2
+en,224,substitute,2,conxole,1,2
+en,224,extra,0,conssole,0,2
+en,224,extra,2,conssole,1,2
+en,225,title,0,color picker,1,3
+en,225,title,2,color picker,1,3
+en,225,missing,0,color icker,1,3
+en,225,missing,2,color icker,1,3
+en,225,swap,0,colorp icker,0,3
+en,225,swap,2,colorp icker,1,3
+en,225,substitute,0,color xicker,0,3
+en,225,substitute,2,color xicker,1,3
+en,225,extra,0,color ppicker,0,3
+en,225,extra,2,color ppicker,1,3
+en,226,title,0,bluetooth settings,1,1
+en,226,title,2,bluetooth settings,1,1
+en,226,missing,0,bluetoothsettings,1,1
+en,226,missing,2,bluetoothsettings,1,1
+en,226,swap,0,bluetoot hsettings,0,1
+en,226,swap,2,bluetoot hsettings,1,1
+en,226,substitute,0,bluetoothxsettings,0,1
+en,226,substitute,2,bluetoothxsettings,1,1
+en,226,extra,0,bluetooth  settings,0,1
+en,226,extra,2,bluetooth  settings,1,1
+en,227,title,0,sound preferences,1,2
+en,227,title,2,sound preferences,1,2
+en,227,missing,0,sound prferences,1,2
+en,227,missing,2,sound prferences,1,2
+en,227,swap,0,sound perferences,0,2
+en,227,swap,2,sound perferences,1,2
+en,227,substitute,0,sound prxferences,0,2
+en,227,substitute,2,sound prxferences,1,2
+en,227,extra,0,sound preeferences,0,2
+en,227,extra,2,sound preeferences,1,2
+en,228,title,0,open downloads,1,7
+en,228,title,2,open downloads,1,7
+en,228,missing,0,open donloads,1,7
+en,228,missing,2,open donloads,1,7
+en,228,swap,0,open dwonloads,0,7
+en,228,swap,2,open dwonloads,1,7
+en,228,substitute,0,open doxnloads,0,7
+en,228,substitute,2,open doxnloads,1,7
+en,228,extra,0,open dowwnloads,0,7
+en,228,extra,2,open dowwnloads,1,7
+en,229,title,0,open documents,1,8
+en,229,title,2,open documents,1,8
+en,229,missing,0,open douments,1,8
+en,229,missing,2,open douments,1,8
+en,229,swap,0,open dcouments,0,7
+en,229,swap,2,open dcouments,1,7
+en,229,substitute,0,open doxuments,0,0
+en,229,substitute,2,open doxuments,1,14
+en,229,extra,0,open doccuments,0,8
+en,229,extra,2,open doccuments,1,8
+en,230,title,0,open desktop,1,6
+en,230,title,2,open desktop,1,6
+en,230,missing,0,open dsktop,1,6
+en,230,missing,2,open dsktop,1,6
+en,230,swap,0,open edsktop,0,0
+en,230,swap,2,open edsktop,1,12
+en,230,substitute,0,open dxsktop,0,6
+en,230,substitute,2,open dxsktop,1,6
+en,230,extra,0,open deesktop,0,6
+en,230,extra,2,open deesktop,1,6
+en,231,title,0,show clipboard,1,4
+en,231,title,2,show clipboard,1,4
+en,231,missing,0,show clpboard,1,4
+en,231,missing,2,show clpboard,1,4
+en,231,swap,0,show cilpboard,0,4
+en,231,swap,2,show cilpboard,1,4
+en,231,substitute,0,show clxpboard,0,4
+en,231,substitute,2,show clxpboard,1,4
+en,231,extra,0,show cliipboard,0,4
+en,231,extra,2,show cliipboard,1,4
+en,232,title,0,search bookmarks,1,2
+en,232,title,2,search bookmarks,1,2
+en,232,missing,0,search bokmarks,1,2
+en,232,missing,2,search bokmarks,1,2
+en,232,swap,0,search obokmarks,0,2
+en,232,swap,2,search obokmarks,1,2
+en,232,substitute,0,search bxokmarks,0,2
+en,232,substitute,2,search bxokmarks,1,2
+en,232,extra,0,search boookmarks,0,2
+en,232,extra,2,search boookmarks,1,2
+en,233,title,0,toggle wifi,1,2
+en,233,title,2,toggle wifi,1,2
+en,233,missing,0,toggl wifi,1,2
+en,233,missing,2,toggl wifi,1,2
+en,233,swap,0,toggel wifi,0,2
+en,233,swap,2,toggel wifi,1,2
+en,233,substitute,0,togglx wifi,0,2
+en,233,substitute,2,togglx wifi,1,2
+en,233,extra,0,togglee wifi,0,2
+en,233,extra,2,togglee wifi,1,2
+en,234,title,0,start timer,1,3
+en,234,title,2,start timer,1,3
+en,234,missing,0,starttimer,1,3
+en,234,missing,2,starttimer,1,3
+en,234,swap,0,star ttimer,0,3
+en,234,swap,2,star ttimer,1,3
+en,234,substitute,0,startxtimer,0,3
+en,234,substitute,2,startxtimer,1,3
+en,234,extra,0,start  timer,0,3
+en,234,extra,2,start  timer,1,3
+en,235,title,0,stop timer,1,2
+en,235,title,2,stop timer,1,2
+en,235,missing,0,stop imer,1,2
+en,235,missing,2,stop imer,1,2
+en,235,swap,0,stopt imer,0,2
+en,235,swap,2,stopt imer,1,2
+en,235,substitute,0,stop ximer,0,2
+en,235,substitute,2,stop ximer,1,2
+en,235,extra,0,stop ttimer,0,2
+en,235,extra,2,stop ttimer,1,2
+en,236,title,0,copy link,1,3
+en,236,title,2,copy link,1,3
+en,236,missing,0,copylink,1,3
+en,236,missing,2,copylink,1,3
+en,236,swap,0,cop ylink,0,3
+en,236,swap,2,cop ylink,1,3
+en,236,substitute,0,copyxlink,0,3
+en,236,substitute,2,copyxlink,1,3
+en,236,extra,0,copy  link,0,3
+en,236,extra,2,copy  link,1,3
+en,237,title,0,copy path,1,6
+en,237,title,2,copy path,1,6
+en,237,missing,0,copypath,1,5
+en,237,missing,2,copypath,1,6
+en,237,swap,0,cop ypath,0,0
+en,237,swap,2,cop ypath,1,9
+en,237,substitute,0,copyxpath,0,0
+en,237,substitute,2,copyxpath,1,9
+en,237,extra,0,copy  path,0,0
+en,237,extra,2,copy  path,1,10
+en,238,title,0,new folder,1,3
+en,238,title,2,new folder,1,3
+en,238,missing,0,new flder,1,3
+en,238,missing,2,new flder,1,3
+en,238,swap,0,new oflder,0,3
+en,238,swap,2,new oflder,1,3
+en,238,substitute,0,new fxlder,0,3
+en,238,substitute,2,new fxlder,1,3
+en,238,extra,0,new foolder,0,3
+en,238,extra,2,new foolder,1,3
+en,239,title,0,new window,1,5
+en,239,title,2,new window,1,5
+en,239,missing,0,new wndow,1,5
+en,239,missing,2,new wndow,1,5
+en,239,swap,0,new iwndow,0,5
+en,239,swap,2,new iwndow,1,5
+en,239,substitute,0,new wxndow,0,5
+en,239,substitute,2,new wxndow,1,5
+en,239,extra,0,new wiindow,0,5
+en,239,extra,2,new wiindow,1,5
+fr,240,title,0,météo,1,2
+fr,240,title,2,météo,1,2
+fr,240,missing,0,mééo,1,2
+fr,240,missing,2,mééo,1,2
+fr,240,swap,0,mtééo,0,2
+fr,240,swap,2,mtééo,1,2
+fr,240,substitute,0,méxéo,0,2
+fr,240,substitute,2,méxéo,1,2
+fr,240,extra,0,méttéo,0,2
+fr,240,extra,2,méttéo,1,2
+fr,241,title,0,musique,1,5
+fr,241,title,2,musique,1,5
+fr,241,missing,0,musque,1,4
+fr,241,missing,2,musque,1,4
+fr,241,swap,0,muisque,0,0
+fr,241,swap,2,muisque,1,7
+fr,241,substitute,0,musxque,0,0
+fr,241,substitute,2,musxque,1,7
+fr,241,extra,0,musiique,0,0
+fr,241,extra,2,musiique,1,8
+fr,242,title,0,dictionnaire,1,8
+fr,242,title,2,dictionnaire,1,8
+fr,242,missing,0,dictionaire,1,9
+fr,242,missing,2,dictionaire,1,9
+fr,242,swap,0,dictinonaire,0,0
+fr,242,swap,2,dictinonaire,1,12
+fr,242,substitute,0,dictioxnaire,0,0
+fr,242,substitute,2,dictioxnaire,1,12
+fr,242,extra,0,dictionnnaire,0,8
+fr,242,extra,2,dictionnnaire,1,8
+fr,243,title,0,réglages,1,2
+fr,243,title,2,réglages,1,2
+fr,243,missing,0,réglges,1,2
+fr,243,missing,2,réglges,1,2
+fr,243,swap,0,régalges,0,2
+fr,243,swap,2,régalges,1,2
+fr,243,substitute,0,réglxges,0,2
+fr,243,substitute,2,réglxges,1,2
+fr,243,extra,0,réglaages,0,2
+fr,243,extra,2,réglaages,1,2
+fr,244,title,0,courrier,1,3
+fr,244,title,2,courrier,1,3
+fr,244,missing,0,courier,1,3
+fr,244,missing,2,courier,1,3
+fr,244,swap,0,courrier,1,3
+fr,244,swap,2,courrier,1,3
+fr,244,substitute,0,courxier,0,3
+fr,244,substitute,2,courxier,1,3
+fr,244,extra,0,courrrier,0,3
+fr,244,extra,2,courrrier,1,3
+fr,245,title,0,calculatrice,1,9
+fr,245,title,2,calculatrice,1,9
+fr,245,missing,0,calcultrice,1,9
+fr,245,missing,2,calcultrice,1,9
+fr,245,swap,0,calcualtrice,0,0
+fr,245,swap,2,calcualtrice,1,12
+fr,245,substitute,0,calculxtrice,0,0
+fr,245,substitute,2,calculxtrice,1,12
+fr,245,extra,0,calculaatrice,0,0
+fr,245,extra,2,calculaatrice,1,13
+fr,246,title,0,photothèque,1,6
+fr,246,title,2,photothèque,1,6
+fr,246,missing,0,photohèque,1,7
+fr,246,missing,2,photohèque,1,7
+fr,246,swap,0,phottohèque,0,0
+fr,246,swap,2,phottohèque,1,11
+fr,246,substitute,0,photoxhèque,0,0
+fr,246,substitute,2,photoxhèque,1,11
+fr,246,extra,0,phototthèque,0,6
+fr,246,extra,2,phototthèque,1,6
+fr,247,title,0,aperçu,1,1
+fr,247,title,2,aperçu,1,1
+fr,247,missing,0,apeçu,1,1
+fr,247,missing,2,apeçu,1,1
+fr,247,swap,0,apreçu,0,1
+fr,247,swap,2,apreçu,1,1
+fr,247,substitute,0,apexçu,0,1
+fr,247,substitute,2,apexçu,1,1
+fr,247,extra,0,aperrçu,0,1
+fr,247,extra,2,aperrçu,1,1
+fr,248,title,0,horloge,1,1
+fr,248,title,2,horloge,1,1
+fr,248,missing,0,horoge,1,1
+fr,248,missing,2,horoge,1,1
+fr,248,swap,0,holroge,0,1
+fr,248,swap,2,holroge,1,1
+fr,248,substitute,0,horxoge,0,1
+fr,248,substitute,2,horxoge,1,1
+fr,248,extra,0,horlloge,0,1
+fr,248,extra,2,horlloge,1,1
+fr,249,title,0,téléchargements,1,2
+fr,249,title,2,téléchargements,1,2
+fr,249,missing,0,téléchagements,1,2
+fr,249,missing,2,téléchagements,1,2
+fr,249,swap,0,téléchragements,0,2
+fr,249,swap,2,téléchragements,1,2
+fr,249,substitute,0,téléchaxgements,0,2
+fr,249,substitute,2,téléchaxgements,1,2
+fr,249,extra,0,télécharrgements,0,2
+fr,249,extra,2,télécharrgements,1,2
+fr,250,title,0,ouvrir dossier,1,2
+fr,250,title,2,ouvrir dossier,1,2
+fr,250,missing,0,ouvrir ossier,1,2
+fr,250,missing,2,ouvrir ossier,1,2
+fr,250,swap,0,ouvrird ossier,0,2
+fr,250,swap,2,ouvrird ossier,1,2
+fr,250,substitute,0,ouvrir xossier,0,2
+fr,250,substitute,2,ouvrir xossier,1,2
+fr,250,extra,0,ouvrir ddossier,0,2
+fr,250,extra,2,ouvrir ddossier,1,2
+fr,251,title,0,créer rappel,1,2
+fr,251,title,2,créer rappel,1,2
+fr,251,missing,0,créer appel,1,2
+fr,251,missing,2,créer appel,1,2
+fr,251,swap,0,créerr appel,0,2
+fr,251,swap,2,créerr appel,1,2
+fr,251,substitute,0,créer xappel,0,2
+fr,251,substitute,2,créer xappel,1,2
+fr,251,extra,0,créer rrappel,0,2
+fr,251,extra,2,créer rrappel,1,2
+fr,252,title,0,copier le lien,1,4
+fr,252,title,2,copier le lien,1,4
+fr,252,missing,0,copier e lien,1,4
+fr,252,missing,2,copier e lien,1,4
+fr,252,swap,0,copierl e lien,0,4
+fr,252,swap,2,copierl e lien,1,4
+fr,252,substitute,0,copier xe lien,0,4
+fr,252,substitute,2,copier xe lien,1,4
+fr,252,extra,0,copier lle lien,0,4
+fr,252,extra,2,copier lle lien,1,4
+fr,253,title,0,pièces jointes,1,2
+fr,253,title,2,pièces jointes,1,2
+fr,253,missing,0,pièces ointes,1,2
+fr,253,missing,2,pièces ointes,1,2
+fr,253,swap,0,piècesj ointes,0,2
+fr,253,swap,2,piècesj ointes,1,2
+fr,253,substitute,0,pièces xointes,0,2
+fr,253,substitute,2,pièces xointes,1,2
+fr,253,extra,0,pièces jjointes,0,2
+fr,253,extra,2,pièces jjointes,1,2
+fr,254,title,0,nouvelle fenêtre,1,2
+fr,254,title,2,nouvelle fenêtre,1,2
+fr,254,missing,0,nouvellefenêtre,1,2
+fr,254,missing,2,nouvellefenêtre,1,2
+fr,254,swap,0,nouvell efenêtre,0,2
+fr,254,swap,2,nouvell efenêtre,1,2
+fr,254,substitute,0,nouvellexfenêtre,0,2
+fr,254,substitute,2,nouvellexfenêtre,1,2
+fr,254,extra,0,nouvelle  fenêtre,0,2
+fr,254,extra,2,nouvelle  fenêtre,1,2
+fr,255,title,0,carnet personnel,1,3
+fr,255,title,2,carnet personnel,1,3
+fr,255,missing,0,carnet prsonnel,1,3
+fr,255,missing,2,carnet prsonnel,1,3
+fr,255,swap,0,carnet eprsonnel,0,3
+fr,255,swap,2,carnet eprsonnel,1,3
+fr,255,substitute,0,carnet pxrsonnel,0,3
+fr,255,substitute,2,carnet pxrsonnel,1,3
+fr,255,extra,0,carnet peersonnel,0,3
+fr,255,extra,2,carnet peersonnel,1,3
+fr,256,title,0,gestion des tâches,1,2
+fr,256,title,2,gestion des tâches,1,2
+fr,256,missing,0,gestion ds tâches,1,2
+fr,256,missing,2,gestion ds tâches,1,2
+fr,256,swap,0,gestion eds tâches,0,2
+fr,256,swap,2,gestion eds tâches,1,2
+fr,256,substitute,0,gestion dxs tâches,0,2
+fr,256,substitute,2,gestion dxs tâches,1,2
+fr,256,extra,0,gestion dees tâches,0,2
+fr,256,extra,2,gestion dees tâches,1,2
+fr,257,title,0,éditeur de texte,1,1
+fr,257,title,2,éditeur de texte,1,1
+fr,257,missing,0,éditeur e texte,1,1
+fr,257,missing,2,éditeur e texte,1,1
+fr,257,swap,0,éditeurd e texte,0,1
+fr,257,swap,2,éditeurd e texte,1,1
+fr,257,substitute,0,éditeur xe texte,0,1
+fr,257,substitute,2,éditeur xe texte,1,1
+fr,257,extra,0,éditeur dde texte,0,1
+fr,257,extra,2,éditeur dde texte,1,1
+fr,258,title,0,accès rapide,1,2
+fr,258,title,2,accès rapide,1,2
+fr,258,missing,0,accès apide,1,2
+fr,258,missing,2,accès apide,1,2
+fr,258,swap,0,accèsr apide,0,2
+fr,258,swap,2,accèsr apide,1,2
+fr,258,substitute,0,accès xapide,0,2
+fr,258,substitute,2,accès xapide,1,2
+fr,258,extra,0,accès rrapide,0,2
+fr,258,extra,2,accès rrapide,1,2
+fr,259,title,0,économie énergie,1,2
+fr,259,title,2,économie énergie,1,2
+fr,259,missing,0,économieénergie,1,2
+fr,259,missing,2,économieénergie,1,2
+fr,259,swap,0,économi eénergie,0,2
+fr,259,swap,2,économi eénergie,1,2
+fr,259,substitute,0,économiexénergie,0,2
+fr,259,substitute,2,économiexénergie,1,2
+fr,259,extra,0,économie  énergie,0,2
+fr,259,extra,2,économie  énergie,1,2
+fa,260,title,0,ماشین حساب,1,2
+fa,260,title,2,ماشین حساب,1,2
+fa,260,missing,0,ماشینحساب,1,2
+fa,260,missing,2,ماشینحساب,1,2
+fa,260,swap,0,ماشی نحساب,0,2
+fa,260,swap,2,ماشی نحساب,1,2
+fa,260,substitute,0,ماشینزحساب,0,2
+fa,260,substitute,2,ماشینزحساب,1,2
+fa,260,extra,0,ماشین  حساب,0,2
+fa,260,extra,2,ماشین  حساب,1,2
+fa,261,title,0,تقویم فارسی,1,2
+fa,261,title,2,تقویم فارسی,1,2
+fa,261,missing,0,تقویمفارسی,1,2
+fa,261,missing,2,تقویمفارسی,1,2
+fa,261,swap,0,تقوی مفارسی,0,2
+fa,261,swap,2,تقوی مفارسی,1,2
+fa,261,substitute,0,تقویمزفارسی,0,2
+fa,261,substitute,2,تقویمزفارسی,1,2
+fa,261,extra,0,تقویم  فارسی,0,2
+fa,261,extra,2,تقویم  فارسی,1,2
+fa,262,title,0,ویرایشگر متن,1,1
+fa,262,title,2,ویرایشگر متن,1,1
+fa,262,missing,0,ویرایشر متن,1,1
+fa,262,missing,2,ویرایشر متن,1,1
+fa,262,swap,0,ویرایگشر متن,0,1
+fa,262,swap,2,ویرایگشر متن,1,1
+fa,262,substitute,0,ویرایشزر متن,0,1
+fa,262,substitute,2,ویرایشزر متن,1,1
+fa,262,extra,0,ویرایشگگر متن,0,1
+fa,262,extra,2,ویرایشگگر متن,1,1
+fa,263,title,0,مدیریت فایل,1,2
+fa,263,title,2,مدیریت فایل,1,2
+fa,263,missing,0,مدیری فایل,1,2
+fa,263,missing,2,مدیری فایل,1,2
+fa,263,swap,0,مدیرتی فایل,0,2
+fa,263,swap,2,مدیرتی فایل,1,2
+fa,263,substitute,0,مدیریز فایل,0,2
+fa,263,substitute,2,مدیریز فایل,1,2
+fa,263,extra,0,مدیریتت فایل,0,2
+fa,263,extra,2,مدیریتت فایل,1,2
+fa,264,title,0,تنظیمات سیستم,1,2
+fa,264,title,2,تنظیمات سیستم,1,2
+fa,264,missing,0,تنظیما سیستم,1,2
+fa,264,missing,2,تنظیما سیستم,1,2
+fa,264,swap,0,تنظیمتا سیستم,0,2
+fa,264,swap,2,تنظیمتا سیستم,1,2
+fa,264,substitute,0,تنظیماز سیستم,0,2
+fa,264,substitute,2,تنظیماز سیستم,1,2
+fa,264,extra,0,تنظیماتت سیستم,0,2
+fa,264,extra,2,تنظیماتت سیستم,1,2
+fa,265,title,0,دفتر یادداشت,1,6
+fa,265,title,2,دفتر یادداشت,1,6
+fa,265,missing,0,دفتر یدداشت,1,6
+fa,265,missing,2,دفتر یدداشت,1,6
+fa,265,swap,0,دفتر ایدداشت,0,6
+fa,265,swap,2,دفتر ایدداشت,1,6
+fa,265,substitute,0,دفتر یزدداشت,0,6
+fa,265,substitute,2,دفتر یزدداشت,1,6
+fa,265,extra,0,دفتر یاادداشت,0,6
+fa,265,extra,2,دفتر یاادداشت,1,6
+fa,266,title,0,پخش موسیقی,1,2
+fa,266,title,2,پخش موسیقی,1,2
+fa,266,missing,0,پخش مسیقی,1,2
+fa,266,missing,2,پخش مسیقی,1,2
+fa,266,swap,0,پخش ومسیقی,0,2
+fa,266,swap,2,پخش ومسیقی,1,2
+fa,266,substitute,0,پخش مزسیقی,0,2
+fa,266,substitute,2,پخش مزسیقی,1,2
+fa,266,extra,0,پخش مووسیقی,0,2
+fa,266,extra,2,پخش مووسیقی,1,2
+fa,267,title,0,مرورگر وب,1,1
+fa,267,title,2,مرورگر وب,1,1
+fa,267,missing,0,مرورر وب,1,1
+fa,267,missing,2,مرورر وب,1,1
+fa,267,swap,0,مروگرر وب,0,1
+fa,267,swap,2,مروگرر وب,1,1
+fa,267,substitute,0,مرورزر وب,0,1
+fa,267,substitute,2,مرورزر وب,1,1
+fa,267,extra,0,مرورگگر وب,0,1
+fa,267,extra,2,مرورگگر وب,1,1
+fa,268,title,0,پیام رسان,1,1
+fa,268,title,2,پیام رسان,1,1
+fa,268,missing,0,پیامرسان,1,1
+fa,268,missing,2,پیامرسان,1,1
+fa,268,swap,0,پیا مرسان,0,1
+fa,268,swap,2,پیا مرسان,1,1
+fa,268,substitute,0,پیامزرسان,0,1
+fa,268,substitute,2,پیامزرسان,1,1
+fa,268,extra,0,پیام  رسان,0,1
+fa,268,extra,2,پیام  رسان,1,1
+fa,269,title,0,عکس های من,1,1
+fa,269,title,2,عکس های من,1,1
+fa,269,missing,0,عکس هی من,1,1
+fa,269,missing,2,عکس هی من,1,1
+fa,269,swap,0,عکس اهی من,0,1
+fa,269,swap,2,عکس اهی من,1,1
+fa,269,substitute,0,عکس هزی من,0,1
+fa,269,substitute,2,عکس هزی من,1,1
+fa,269,extra,0,عکس هاای من,0,1
+fa,269,extra,2,عکس هاای من,1,1
+fa,270,title,0,دفتر تلفن,1,1
+fa,270,title,2,دفتر تلفن,1,1
+fa,270,missing,0,دفترتلفن,1,1
+fa,270,missing,2,دفترتلفن,1,1
+fa,270,swap,0,دفت رتلفن,0,1
+fa,270,swap,2,دفت رتلفن,1,1
+fa,270,substitute,0,دفترزتلفن,0,1
+fa,270,substitute,2,دفترزتلفن,1,1
+fa,270,extra,0,دفتر  تلفن,0,1
+fa,270,extra,2,دفتر  تلفن,1,1
+fa,271,title,0,فایل جدید,1,1
+fa,271,title,2,فایل جدید,1,1
+fa,271,missing,0,فایلجدید,1,1
+fa,271,missing,2,فایلجدید,1,1
+fa,271,swap,0,فای لجدید,0,1
+fa,271,swap,2,فای لجدید,1,1
+fa,271,substitute,0,فایلزجدید,0,1
+fa,271,substitute,2,فایلزجدید,1,1
+fa,271,extra,0,فایل  جدید,0,1
+fa,271,extra,2,فایل  جدید,1,1
+fa,272,title,0,حافظه موقت,1,1
+fa,272,title,2,حافظه موقت,1,1
+fa,272,missing,0,حافظهموقت,1,1
+fa,272,missing,2,حافظهموقت,1,1
+fa,272,swap,0,حافظ هموقت,0,1
+fa,272,swap,2,حافظ هموقت,1,1
+fa,272,substitute,0,حافظهزموقت,0,1
+fa,272,substitute,2,حافظهزموقت,1,1
+fa,272,extra,0,حافظه  موقت,0,1
+fa,272,extra,2,حافظه  موقت,1,1
+fa,273,title,0,نمایش نقشه,1,2
+fa,273,title,2,نمایش نقشه,1,2
+fa,273,missing,0,نمایشنقشه,1,2
+fa,273,missing,2,نمایشنقشه,1,2
+fa,273,swap,0,نمای شنقشه,0,2
+fa,273,swap,2,نمای شنقشه,1,2
+fa,273,substitute,0,نمایشزنقشه,0,2
+fa,273,substitute,2,نمایشزنقشه,1,2
+fa,273,extra,0,نمایش  نقشه,0,2
+fa,273,extra,2,نمایش  نقشه,1,2
+fa,274,title,0,تغییر زبان,1,1
+fa,274,title,2,تغییر زبان,1,1
+fa,274,missing,0,تغییرزبان,1,1
+fa,274,missing,2,تغییرزبان,1,1
+fa,274,swap,0,تغیی رزبان,0,1
+fa,274,swap,2,تغیی رزبان,1,1
+fa,274,substitute,0,تغییرززبان,0,1
+fa,274,substitute,2,تغییرززبان,1,1
+fa,274,extra,0,تغییر  زبان,0,1
+fa,274,extra,2,تغییر  زبان,1,1
+fa,275,title,0,نرم افزار,1,1
+fa,275,title,2,نرم افزار,1,1
+fa,275,missing,0,نرم فزار,1,1
+fa,275,missing,2,نرم فزار,1,1
+fa,275,swap,0,نرما فزار,0,1
+fa,275,swap,2,نرما فزار,1,1
+fa,275,substitute,0,نرم زفزار,0,1
+fa,275,substitute,2,نرم زفزار,1,1
+fa,275,extra,0,نرم اافزار,0,1
+fa,275,extra,2,نرم اافزار,1,1
+fa,276,title,0,جستجوی سریع,1,1
+fa,276,title,2,جستجوی سریع,1,1
+fa,276,missing,0,جستجو سریع,1,1
+fa,276,missing,2,جستجو سریع,1,1
+fa,276,swap,0,جستجیو سریع,0,1
+fa,276,swap,2,جستجیو سریع,1,1
+fa,276,substitute,0,جستجوز سریع,0,1
+fa,276,substitute,2,جستجوز سریع,1,1
+fa,276,extra,0,جستجویی سریع,0,1
+fa,276,extra,2,جستجویی سریع,1,1
+fa,277,title,0,آب و هوا,1,1
+fa,277,title,2,آب و هوا,1,1
+fa,277,missing,0,آب وهوا,1,1
+fa,277,missing,2,آب وهوا,1,1
+fa,277,swap,0,آب  وهوا,0,1
+fa,277,swap,2,آب  وهوا,1,1
+fa,277,substitute,0,آب وزهوا,0,1
+fa,277,substitute,2,آب وزهوا,1,1
+fa,277,extra,0,آب و  هوا,0,1
+fa,277,extra,2,آب و  هوا,1,1
+fa,278,title,0,صدای سیستم,1,1
+fa,278,title,2,صدای سیستم,1,1
+fa,278,missing,0,صدای یستم,1,1
+fa,278,missing,2,صدای یستم,1,1
+fa,278,swap,0,صدایس یستم,0,1
+fa,278,swap,2,صدایس یستم,1,1
+fa,278,substitute,0,صدای زیستم,0,1
+fa,278,substitute,2,صدای زیستم,1,1
+fa,278,extra,0,صدای سسیستم,0,1
+fa,278,extra,2,صدای سسیستم,1,1
+fa,279,title,0,ذخیره تصویر,1,1
+fa,279,title,2,ذخیره تصویر,1,1
+fa,279,missing,0,ذخیرهتصویر,1,1
+fa,279,missing,2,ذخیرهتصویر,1,1
+fa,279,swap,0,ذخیر هتصویر,0,1
+fa,279,swap,2,ذخیر هتصویر,1,1
+fa,279,substitute,0,ذخیرهزتصویر,0,1
+fa,279,substitute,2,ذخیرهزتصویر,1,1
+fa,279,extra,0,ذخیره  تصویر,0,1
+fa,279,extra,2,ذخیره  تصویر,1,1
+ja,280,title,0,音楽再生,1,1
+ja,280,title,2,音楽再生,1,1
+ja,280,missing,0,音楽生,1,1
+ja,280,missing,2,音楽生,1,1
+ja,280,swap,0,音再楽生,0,1
+ja,280,swap,2,音再楽生,1,1
+ja,280,substitute,0,音楽京生,0,1
+ja,280,substitute,2,音楽京生,1,1
+ja,280,extra,0,音楽再再生,0,1
+ja,280,extra,2,音楽再再生,1,1
+ja,281,title,0,写真編集,1,1
+ja,281,title,2,写真編集,1,1
+ja,281,missing,0,写真集,1,1
+ja,281,missing,2,写真集,1,1
+ja,281,swap,0,写編真集,0,1
+ja,281,swap,2,写編真集,1,1
+ja,281,substitute,0,写真京集,0,1
+ja,281,substitute,2,写真京集,1,1
+ja,281,extra,0,写真編編集,0,1
+ja,281,extra,2,写真編編集,1,1
+ja,282,title,0,地図検索,1,1
+ja,282,title,2,地図検索,1,1
+ja,282,missing,0,地図索,1,1
+ja,282,missing,2,地図索,1,1
+ja,282,swap,0,地検図索,0,1
+ja,282,swap,2,地検図索,1,1
+ja,282,substitute,0,地図京索,0,1
+ja,282,substitute,2,地図京索,1,1
+ja,282,extra,0,地図検検索,0,1
+ja,282,extra,2,地図検検索,1,1
+ja,283,title,0,画像保存,1,1
+ja,283,title,2,画像保存,1,1
+ja,283,missing,0,画像存,1,1
+ja,283,missing,2,画像存,1,1
+ja,283,swap,0,画保像存,0,1
+ja,283,swap,2,画保像存,1,1
+ja,283,substitute,0,画像京存,0,1
+ja,283,substitute,2,画像京存,1,1
+ja,283,extra,0,画像保保存,0,1
+ja,283,extra,2,画像保保存,1,1
+ja,284,title,0,画面録画,1,2
+ja,284,title,2,画面録画,1,2
+ja,284,missing,0,画面画,1,2
+ja,284,missing,2,画面画,1,2
+ja,284,swap,0,画録面画,0,2
+ja,284,swap,2,画録面画,1,2
+ja,284,substitute,0,画面京画,0,2
+ja,284,substitute,2,画面京画,1,2
+ja,284,extra,0,画面録録画,0,2
+ja,284,extra,2,画面録録画,1,2
+ja,285,title,0,設定画面,1,1
+ja,285,title,2,設定画面,1,1
+ja,285,missing,0,設定面,1,1
+ja,285,missing,2,設定面,1,1
+ja,285,swap,0,設画定面,0,1
+ja,285,swap,2,設画定面,1,1
+ja,285,substitute,0,設定京面,0,1
+ja,285,substitute,2,設定京面,1,1
+ja,285,extra,0,設定画画面,0,1
+ja,285,extra,2,設定画画面,1,1
+ja,286,title,0,時刻表示,1,1
+ja,286,title,2,時刻表示,1,1
+ja,286,missing,0,時刻示,1,1
+ja,286,missing,2,時刻示,1,1
+ja,286,swap,0,時表刻示,0,1
+ja,286,swap,2,時表刻示,1,1
+ja,286,substitute,0,時刻京示,0,1
+ja,286,substitute,2,時刻京示,1,1
+ja,286,extra,0,時刻表表示,0,1
+ja,286,extra,2,時刻表表示,1,1
+ja,287,title,0,日本語入力,1,1
+ja,287,title,2,日本語入力,1,1
+ja,287,missing,0,日本入力,1,1
+ja,287,missing,2,日本入力,1,1
+ja,287,swap,0,日語本入力,0,1
+ja,287,swap,2,日語本入力,1,1
+ja,287,substitute,0,日本京入力,0,1
+ja,287,substitute,2,日本京入力,1,1
+ja,287,extra,0,日本語語入力,0,1
+ja,287,extra,2,日本語語入力,1,1
+ja,288,title,0,新規作成,1,1
+ja,288,title,2,新規作成,1,1
+ja,288,missing,0,新規成,1,1
+ja,288,missing,2,新規成,1,1
+ja,288,swap,0,新作規成,0,1
+ja,288,swap,2,新作規成,1,1
+ja,288,substitute,0,新規京成,0,1
+ja,288,substitute,2,新規京成,1,1
+ja,288,extra,0,新規作作成,0,1
+ja,288,extra,2,新規作作成,1,1
+ja,289,title,0,資料検索,1,1
+ja,289,title,2,資料検索,1,1
+ja,289,missing,0,資料索,1,1
+ja,289,missing,2,資料索,1,1
+ja,289,swap,0,資検料索,0,1
+ja,289,swap,2,資検料索,1,1
+ja,289,substitute,0,資料京索,0,1
+ja,289,substitute,2,資料京索,1,1
+ja,289,extra,0,資料検検索,0,1
+ja,289,extra,2,資料検検索,1,1
+ja,290,title,0,連絡先一覧,1,1
+ja,290,title,2,連絡先一覧,1,1
+ja,290,missing,0,連絡一覧,1,1
+ja,290,missing,2,連絡一覧,1,1
+ja,290,swap,0,連先絡一覧,0,1
+ja,290,swap,2,連先絡一覧,1,1
+ja,290,substitute,0,連絡京一覧,0,1
+ja,290,substitute,2,連絡京一覧,1,1
+ja,290,extra,0,連絡先先一覧,0,1
+ja,290,extra,2,連絡先先一覧,1,1
+ja,291,title,0,電卓アプリ,1,2
+ja,291,title,2,電卓アプリ,1,2
+ja,291,missing,0,電卓プリ,1,2
+ja,291,missing,2,電卓プリ,1,2
+ja,291,swap,0,電ア卓プリ,0,2
+ja,291,swap,2,電ア卓プリ,1,2
+ja,291,substitute,0,電卓京プリ,0,2
+ja,291,substitute,2,電卓京プリ,1,2
+ja,291,extra,0,電卓アアプリ,0,2
+ja,291,extra,2,電卓アアプリ,1,2
+ja,292,title,0,天気予報,1,1
+ja,292,title,2,天気予報,1,1
+ja,292,missing,0,天気報,1,1
+ja,292,missing,2,天気報,1,1
+ja,292,swap,0,天予気報,0,1
+ja,292,swap,2,天予気報,1,1
+ja,292,substitute,0,天気京報,0,1
+ja,292,substitute,2,天気京報,1,1
+ja,292,extra,0,天気予予報,0,1
+ja,292,extra,2,天気予予報,1,1
+ja,293,title,0,電子書籍,1,1
+ja,293,title,2,電子書籍,1,1
+ja,293,missing,0,電子籍,1,1
+ja,293,missing,2,電子籍,1,1
+ja,293,swap,0,電書子籍,0,1
+ja,293,swap,2,電書子籍,1,1
+ja,293,substitute,0,電子京籍,0,1
+ja,293,substitute,2,電子京籍,1,1
+ja,293,extra,0,電子書書籍,0,1
+ja,293,extra,2,電子書書籍,1,1
+ja,294,title,0,予定管理,1,1
+ja,294,title,2,予定管理,1,1
+ja,294,missing,0,予定理,1,1
+ja,294,missing,2,予定理,1,1
+ja,294,swap,0,予管定理,0,1
+ja,294,swap,2,予管定理,1,1
+ja,294,substitute,0,予定京理,0,1
+ja,294,substitute,2,予定京理,1,1
+ja,294,extra,0,予定管管理,0,1
+ja,294,extra,2,予定管管理,1,1
+ja,295,title,0,通知設定,1,1
+ja,295,title,2,通知設定,1,1
+ja,295,missing,0,通知定,1,1
+ja,295,missing,2,通知定,1,1
+ja,295,swap,0,通設知定,0,1
+ja,295,swap,2,通設知定,1,1
+ja,295,substitute,0,通知京定,0,1
+ja,295,substitute,2,通知京定,1,1
+ja,295,extra,0,通知設設定,0,1
+ja,295,extra,2,通知設設定,1,1
+ja,296,title,0,動画再生,1,1
+ja,296,title,2,動画再生,1,1
+ja,296,missing,0,動画生,1,1
+ja,296,missing,2,動画生,1,1
+ja,296,swap,0,動再画生,0,1
+ja,296,swap,2,動再画生,1,1
+ja,296,substitute,0,動画京生,0,1
+ja,296,substitute,2,動画京生,1,1
+ja,296,extra,0,動画再再生,0,1
+ja,296,extra,2,動画再再生,1,1
+ja,297,title,0,音量調整,1,2
+ja,297,title,2,音量調整,1,2
+ja,297,missing,0,音量整,1,2
+ja,297,missing,2,音量整,1,2
+ja,297,swap,0,音調量整,0,2
+ja,297,swap,2,音調量整,1,2
+ja,297,substitute,0,音量京整,0,2
+ja,297,substitute,2,音量京整,1,2
+ja,297,extra,0,音量調調整,0,2
+ja,297,extra,2,音量調調整,1,2
+ja,298,title,0,翻訳機能,1,1
+ja,298,title,2,翻訳機能,1,1
+ja,298,missing,0,翻訳能,1,1
+ja,298,missing,2,翻訳能,1,1
+ja,298,swap,0,翻機訳能,0,1
+ja,298,swap,2,翻機訳能,1,1
+ja,298,substitute,0,翻訳京能,0,1
+ja,298,substitute,2,翻訳京能,1,1
+ja,298,extra,0,翻訳機機能,0,1
+ja,298,extra,2,翻訳機機能,1,1
+ja,299,title,0,文字入力,1,1
+ja,299,title,2,文字入力,1,1
+ja,299,missing,0,文字力,1,1
+ja,299,missing,2,文字力,1,1
+ja,299,swap,0,文入字力,0,1
+ja,299,swap,2,文入字力,1,1
+ja,299,substitute,0,文字京力,0,1
+ja,299,substitute,2,文字京力,1,1
+ja,299,extra,0,文字入入力,0,1
+ja,299,extra,2,文字入入力,1,1

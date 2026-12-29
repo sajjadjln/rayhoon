@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*.mobileprovision
+*.dSYM/
+*.xcuserstate
+xcuserdata/
+__pycache__/
+macos/build.log
+phase1/filter.wasm
+phase1/rerun/
+phase1/followup/unit.log
+phase1/followup/windows-check.log

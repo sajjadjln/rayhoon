@@ -1,0 +1,6 @@
+10 s average 0.012061% of one core
+20 s average 0.006033% of one core
+30 s average 0.070470% of one core
+40 s average 0.059847% of one core
+50 s average 1.492537% of one core
+60 s average 2.356982% of one core
