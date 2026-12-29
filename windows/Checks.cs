@@ -19,7 +19,8 @@ static class Checks
         try
         {
             using var panel = new Panel(true);
-            panel.Show();
+            if (Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true") panel.Start();
+            else panel.Show();
             panel.Check(directory, report);
             panel.Hide();
             report.WriteLine("PASS");
@@ -79,16 +80,18 @@ sealed partial class Panel
         Type("128 * 4"); Execute(); Assert(Query.Text == "512" && Catalog.Calculate("9/0") == null, "calculator");
         Type("timer"); Execute(); Assert(deadline != null, "focus");
         Type(""); Select(3); var chosen = Selected; Tab(); Tab(); Assert(Selected == chosen, "selection restore");
+        cpu = .22; CpuText.Text = "22%";
         ToggleMeters(this, new());
         foreach (var value in new[] { .12,.23,.17,.12,.09,.16,.22,.11,.08,.14,.12,.13,.23,.32,.27,.15,.13,.12,.19,.28,.22 }) history.Enqueue(value);
-        CpuText.Text = "22%"; PaintGraph(); Capture("apps");
+        PaintGraph(); Capture("apps");
         ToggleFocus(this, new()); ToggleMeters(this, new());
         Assert(deadline == null, "focus stopped");
         Assert(FileTerm("/files Project") == "Project" && FileTerm("/filesave") == null, "scope");
         Assert(FileQuery.Parse("Folder/test") == null, "invalid path");
         var sql = FileQuery.Parse("a'b_%[")!.Sql([@"C:\User's Files"]);
         Assert(sql.Contains("a''b[_][%][[]") && sql.Contains("User''s Files"), "query escapes");
-        var root = Path.Combine(output, "fixtures");
+        using var sandbox = new Fixtures();
+        var root = sandbox.Path;
         Directory.CreateDirectory(Path.Combine(root,"Design system"));
         foreach (var file in new[] { "Design notes.pdf", "Design archive.zip", "Design review.pptx",
             "Product design.png", "Design Café.txt", "Design.xlsx" })
@@ -118,6 +121,37 @@ sealed partial class Panel
         Assert(rows.Length == 0 && search.Error != null, "discard stale results");
         Type("design"); Dismiss();
         Assert(search.Input == "" && !search.Busy && !pulse.IsEnabled && rows.Length == 0, "dismiss clears state");
+        if (Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true")
+        {
+            Assert(hot == 0 && tray?.Visible == true, "global shortcut and tray");
+            Toggle();
+            Assert(IsVisible && pulse.IsEnabled && Query.Text == "", "reopen");
+            Dismiss();
+            var oldContext = SynchronizationContext.Current;
+            SynchronizationContext.SetSynchronizationContext(new DispatcherSynchronizationContext(Dispatcher));
+            try
+            {
+                var frame = new DispatcherFrame();
+                async Task Probe()
+                {
+                    try
+                    {
+                        var abandoned = search.Update("discarded-1234", () => { });
+                        await search.Update("RayhoonChecks-826390", () => { });
+                        await abandoned;
+                        Assert(search.Error == null && !search.Busy && search.Input == "RayhoonChecks-826390",
+                            "file provider and cancellation");
+                        report.WriteLine(search.Current.Fallback ? "Provider: limited filesystem fallback" : "Provider: Windows Search");
+                        search.Clear();
+                    }
+                    finally { frame.Continue = false; }
+                }
+                var probe = Probe();
+                Dispatcher.PushFrame(frame);
+                probe.GetAwaiter().GetResult();
+            }
+            finally { SynchronizationContext.SetSynchronizationContext(oldContext); }
+        }
         report.WriteLine("PASS panel, app ranking, actions, aliases, timer, file matching, privacy and fallback");
 
         var synthetic = Enumerable.Range(0,10000).Select(i => new Item("Studio tool " + i, "app" + i)).ToArray();
@@ -132,5 +166,13 @@ sealed partial class Panel
         Checks.Time(report, "File fallback (7 fixtures)", 100, _ => FileSearch.Local(query, [root], null, CancellationToken.None));
         Assert(Catalog.Discover().Any(x => x.Name == "File Explorer"), "shell discovery");
         report.WriteLine("PASS Windows shell discovery");
+    }
+
+    // Keep file fixtures outside the hidden .build tree and isolated per run.
+    sealed class Fixtures : IDisposable
+    {
+        readonly DirectoryInfo root = Directory.CreateTempSubdirectory("RayhoonChecks-");
+        public string Path => root.FullName;
+        public void Dispose() => root.Delete(true);
     }
 }

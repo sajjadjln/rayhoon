@@ -20,7 +20,7 @@ sealed partial class Panel : Window, IDisposable
     Item[]? deferred;
     Item? target;
     string previous = "";
-    bool modal, setting, fileMode, scanning, aliasEditor, saveFailed;
+    bool modal, setting, fileMode, scanning, aliasEditor, saveFailed, quitting;
     long lastScan;
 
     public Panel(bool test = false)
@@ -204,7 +204,8 @@ sealed partial class Panel : Window, IDisposable
     {
         if (e.Key == Key.ImeProcessed || e.IsRepeat && e.Key is Key.Enter or Key.Tab) return;
         bool ctrl = Keyboard.Modifiers.HasFlag(ModifierKeys.Control);
-        switch (e.Key)
+        var key = e.Key == Key.System ? e.SystemKey : e.Key;
+        switch (key)
         {
             case Key.Down: case Key.Up:
                 search.Hold = true;
@@ -358,7 +359,11 @@ sealed partial class Panel : Window, IDisposable
     }
     protected override void OnClosing(CancelEventArgs e)
     {
-        if (IsVisible && !testing) Dismiss();
+        if (!quitting && !testing)
+        {
+            e.Cancel = true;
+            Dismiss();
+        }
         base.OnClosing(e);
     }
 }

@@ -70,10 +70,12 @@ sealed partial class Panel
             prefs.Recents.Clear(); Save(); Rebuild(); Refresh();
         });
         menu.Items.Add(new Forms.ToolStripSeparator());
-        menu.Items.Add("Quit Rayhoon", null, (_, _) => Application.Current.Shutdown());
+        menu.Items.Add("Quit Rayhoon", null, (_, _) => {
+            quitting = true;
+            Application.Current.Shutdown();
+        });
         Bind(Math.Clamp(prefs.Shortcut, 0, Keys.Length - 1));
         Present();
-        Scan();
     }
     void Bind(int index)
     {
@@ -101,7 +103,7 @@ sealed partial class Panel
         if (modal) return;
         if (iconLifetime.IsCancellationRequested) { iconLifetime.Dispose(); iconLifetime = new(); }
         if (deferred != null) { apps = deferred; deferred = null; Rebuild(); }
-        if (files) { fileMode = true; target = null; SetText(""); }
+        if (files) { fileMode = true; target = null; aliasEditor = false; SetText(""); }
         Theme();
         Refresh();
         var area = Forms.Screen.FromPoint(Forms.Cursor.Position).WorkingArea;
