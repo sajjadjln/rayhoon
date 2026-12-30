@@ -1,0 +1,36 @@
+name: macOS
+on:
+  push:
+    branches: [main]
+    paths: ['macos/**', 'core/**', '.github/workflows/macos.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Build and verify Apple Silicon app
+        run: |
+          test "$(uname -m)" = arm64
+          cargo test --manifest-path core/Cargo.toml --locked
+          bash macos/build.sh
+          cd macos/dist
+          lipo -verify_arch arm64 Rayhoon.app/Contents/MacOS/Rayhoon
+          Rayhoon.app/Contents/MacOS/Rayhoon --self-test
+          ditto -c -k --keepParent Rayhoon.app Rayhoon-macOS-arm64.zip
+          ditto -x -k Rayhoon-macOS-arm64.zip unpacked
+          codesign --verify --strict unpacked/Rayhoon.app
+          test -x unpacked/Rayhoon.app/Contents/MacOS/Rayhoon
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: Rayhoon-macOS-arm64
+          path: macos/dist/Rayhoon-macOS-arm64.zip
+          if-no-files-found: error
+          compression-level: 0

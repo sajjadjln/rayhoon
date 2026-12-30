@@ -2,6 +2,13 @@
 
 Rayhoon is a keyboard launcher for Apple Silicon Macs and Windows 11 x64. Both apps use a shared Rust ranking engine and the system file index.
 
+## [Download the latest release](https://github.com/sajjadjln/rayhoon/releases/latest)
+
+- **Windows 11 x64** — Extract the entire `Rayhoon-Windows-x64.zip` folder, run `Rayhoon.exe` and press **Alt + Space**.
+- **macOS 14+ on Apple Silicon** — Extract `Rayhoon-macOS-arm64.zip`, move `Rayhoon.app` to Applications and open it. Press **Control + Option + Command + Y**.
+
+The Windows app is unsigned. The Mac app is ad-hoc signed and has not been notarized by Apple. Your system may warn you or block launch.
+
 ![Rayhoon file search with example results](macos/benchmarks/Files.png)
 
 ## Windows

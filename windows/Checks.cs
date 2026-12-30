@@ -147,7 +147,7 @@ sealed partial class Panel
         Assert(search.Input == "" && !search.Busy && !pulse.IsEnabled && rows.Length == 0, "dismiss clears state");
         if (Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true")
         {
-            Assert(hot == 0 && tray?.Visible == true, "global shortcut and tray");
+            Assert(hot == new Preferences().Shortcut && tray?.Visible == true, "default global shortcut and tray");
             Toggle();
             Assert(IsVisible && pulse.IsEnabled && Query.Text == "", "reopen");
             Dismiss();
