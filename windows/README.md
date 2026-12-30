@@ -4,12 +4,19 @@ The x64 build targets Windows 11. It uses WPF, the shared Rust ranking engine an
 
 ## Install
 
-Open the latest successful [Windows run](https://github.com/sajjadjln/rayhoon/actions/workflows/windows.yml), download **Rayhoon-Windows-x64** under Artifacts and extract it.
+1. Download [Rayhoon-Windows-x64.zip](https://github.com/sajjadjln/rayhoon/releases/latest/download/Rayhoon-Windows-x64.zip) from [GitHub Releases](https://github.com/sajjadjln/rayhoon/releases/latest).
+2. Choose **Extract All** and keep the extracted files together. Run `Rayhoon.exe` from that folder.
+3. Press **Alt + Space** to show or hide the launcher. Rayhoon uses a dark panel with mint highlights even in Windows light mode. Windows high contrast takes priority.
 
-- Run `Rayhoon-Setup-x64.exe` for a per-user installation and a Start menu entry.
-- For a portable copy, extract all of `Rayhoon-Portable-x64.zip` together and run `Rayhoon.exe` inside the extracted folder.
+For a Start menu installation, the separate [Windows build artifact](https://github.com/sajjadjln/rayhoon/actions/workflows/windows.yml) includes `Rayhoon-Setup-x64.exe` and a portable ZIP.
 
-Quit a running copy from the tray before replacing it. Launching another copy reopens the existing panel. The tray menu also lets you switch shortcuts, open file search, refresh the app list, and clear recent apps.
+## Updates and shortcuts
+
+Before upgrading, right-click the tray icon and choose **Quit Rayhoon**. Extract the new ZIP into a fresh folder and run the new copy. Starting a second copy while the first is running reopens the existing panel.
+
+Upgrades retain your saved shortcut, including the previous **Ctrl + Alt + Shift + Y** default. To switch, right-click the Rayhoon tray icon and choose **Shortcut → Alt + Space**. The check mark shows the active shortcut.
+
+If another app has claimed **Alt + Space** at startup, Rayhoon tries **Ctrl + Alt + Shift + Y** and saves it if successful. Click the tray icon to open Rayhoon or use **Shortcut** to choose another combination. If you free up **Alt + Space**, select it again in the menu.
 
 | Keyboard | Action |
 | --- | --- |
