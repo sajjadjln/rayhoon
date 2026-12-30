@@ -6,7 +6,7 @@ Rayhoon is a keyboard launcher for Apple Silicon Macs and Windows 11 x64. Both a
 
 ## Windows
 
-Download **Rayhoon-Windows-x64** from the latest successful [Windows build](https://github.com/sajjadjln/rayhoon/actions/workflows/windows.yml). Extract the artifact and run the installer or unpack the portable ZIP. Press **Ctrl + Alt + Shift + Y** to open Rayhoon and **Ctrl + F** to search files. See the [Windows guide](windows/README.md) for setup, shortcuts and build instructions.
+Download **Rayhoon-Windows-x64** from the latest successful [Windows build](https://github.com/sajjadjln/rayhoon/actions/workflows/windows.yml). Extract the artifact and run the installer or unpack the portable ZIP. Press **Alt + Space** to open Rayhoon and **Ctrl + F** to search files. See the [Windows guide](windows/README.md) for setup, shortcuts and build instructions.
 
 ## macOS
 

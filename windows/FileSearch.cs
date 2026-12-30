@@ -27,15 +27,42 @@ sealed record FileQuery(string Text, string[] Terms)
     int Tier(string name)
     {
         if (Compare.Compare(name, Text, Options) == 0) return 0;
-        if (Compare.Compare(Path.GetFileNameWithoutExtension(name), Text, Options) == 0) return 1;
+        if (Compare.Compare(Path.GetFileNameWithoutExtension(name.AsSpan()), Text.AsSpan(), Options) == 0) return 1;
         if (Compare.IsPrefix(name, Text, Options)) return 2;
         if (Compare.IsPrefix(name, Terms[0], Options)) return 3;
         return Compare.IndexOf(name, Text, Options) >= 0 ? 4 : 5;
     }
     public FilePage Rank(FilePage page)
     {
-        var matches = page.Rows.Where(row => Matches(row.Name)).OrderBy(row => Tier(row.Name)).Take(33).ToArray();
-        return new(matches.Length > 32 ? matches[..32] : matches, page.Limited || matches.Length > 32, page.Fallback);
+        // Stable buckets preserve the provider's recency order within each tier.
+        Span<int> counts = stackalloc int[6];
+        counts.Clear();
+        Span<byte> tiers = page.Rows.Length <= 256 ? stackalloc byte[page.Rows.Length] : new byte[page.Rows.Length];
+        int total = 0;
+        for (int i = 0; i < page.Rows.Length; i++)
+        {
+            string name = page.Rows[i].Name;
+            if (!Matches(name)) { tiers[i] = byte.MaxValue; continue; }
+            int tier = Tier(name);
+            tiers[i] = (byte)tier;
+            counts[tier]++;
+            total++;
+        }
+        var matches = new Item[Math.Min(total, 32)];
+        int offset = 0;
+        for (int i = 0; i < counts.Length; i++)
+        {
+            int size = counts[i];
+            counts[i] = offset;
+            offset += size;
+        }
+        for (int i = 0; i < tiers.Length; i++)
+        {
+            int tier = tiers[i];
+            if (tier != byte.MaxValue && counts[tier] < matches.Length)
+                matches[counts[tier]++] = page.Rows[i];
+        }
+        return new(matches, page.Limited || total > 32, page.Fallback);
     }
 
     // Windows Search SQL uses bracket escapes for literal LIKE wildcards.

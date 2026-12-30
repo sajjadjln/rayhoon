@@ -32,7 +32,6 @@ sealed partial class Panel
     [DllImport("user32.dll")] static extern bool SetForegroundWindow(IntPtr hwnd);
     [DllImport("user32.dll")] static extern bool SetWindowPos(IntPtr hwnd, IntPtr after, int x, int y, int w, int h, uint flags);
     [DllImport("user32.dll")] static extern uint GetDpiForWindow(IntPtr hwnd);
-    [DllImport("dwmapi.dll")] static extern int DwmSetWindowAttribute(IntPtr hwnd, int key, ref int value, int size);
 
     static readonly (string Name, uint Mods, uint Key)[] Keys = [
         ("Ctrl + Alt + Shift + Y", 7, 'Y'), ("Alt + Space", 1, 32), ("Ctrl + Space", 2, 32),
@@ -49,8 +48,6 @@ sealed partial class Panel
     {
         hwnd = new WindowInteropHelper(this).EnsureHandle();
         HwndSource.FromHwnd(hwnd).AddHook(HandleMessage);
-        int rounded = 2;
-        DwmSetWindowAttribute(hwnd, 33, ref rounded, sizeof(int));
         tray = new Forms.NotifyIcon { Text = "Rayhoon", Icon = icon ?? System.Drawing.SystemIcons.Application,
             ContextMenuStrip = menu, Visible = true };
         tray.MouseClick += (_, e) => { if (e.Button == Forms.MouseButtons.Left) Toggle(); };
@@ -75,6 +72,7 @@ sealed partial class Panel
             Application.Current.Shutdown();
         });
         Bind(Math.Clamp(prefs.Shortcut, 0, Keys.Length - 1));
+        if (hot < 0 && prefs.Shortcut != 0) Bind(0);
         Present();
     }
     void Bind(int index)
@@ -110,9 +108,9 @@ sealed partial class Panel
         // Move the hidden HWND first to adopt the destination monitor DPI.
         SetWindowPos(hwnd, IntPtr.Zero, area.Left, area.Top, 0, 0, 0x15);
         var scale = GetDpiForWindow(hwnd) / 96.0;
-        Width = Math.Min(622, area.Width / scale - 12);
+        Width = Math.Min(660, area.Width / scale - 12);
         MaxHeight = area.Height / scale;
-        Results.MaxHeight = Math.Clamp(MaxHeight - 260, 48, 288);
+        Results.MaxHeight = Math.Clamp(MaxHeight - 260, 50, 300);
         int x = area.Left + (area.Width - (int)(Width * scale)) / 2;
         int y = area.Top + Math.Max(0, area.Height / 2 - (int)(263 * scale));
         SetWindowPos(hwnd, IntPtr.Zero, x, y, 0, 0, 0x15);

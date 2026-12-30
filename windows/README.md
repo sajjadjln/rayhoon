@@ -13,7 +13,7 @@ Quit a running copy from the tray before replacing it. Launching another copy re
 
 | Keyboard | Action |
 | --- | --- |
-| Ctrl + Alt + Shift + Y | Show or hide the launcher |
+| Alt + Space | Show or hide the launcher |
 | Ctrl + F | Switch between applications and files, keeping the query |
 | Up / Down | Select a result |
 | Enter | Open the result or run the selected action |

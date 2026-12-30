@@ -6,7 +6,6 @@ using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Media;
-using Microsoft.Win32;
 
 namespace Rayhoon;
 
@@ -34,25 +33,30 @@ sealed partial class Panel : Window, IDisposable
         Theme();
         SetupPulse();
         Rebuild();
-        Refresh();
+        if (test) Refresh();
     }
 
+    bool darkThemeApplied;
     void Theme()
     {
-        bool dark = !SystemParameters.HighContrast && Registry.GetValue(
-            @"HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize",
-            "AppsUseLightTheme", 1) is 0;
-        void Set(string key, string night, string day, Brush contrast)
+        if (darkThemeApplied && !SystemParameters.HighContrast) return;
+        darkThemeApplied = !SystemParameters.HighContrast;
+        void Set(string key, string color, Brush contrast)
         {
             Resources[key] = SystemParameters.HighContrast ? contrast :
-                new SolidColorBrush((Color)ColorConverter.ConvertFromString(dark ? night : day));
+                new SolidColorBrush((Color)ColorConverter.ConvertFromString(color));
         }
-        Set("Paper","#191D1F","#FCFDFC", SystemColors.WindowBrush);
-        Set("Ink","#F0F3F4","#192522", SystemColors.WindowTextBrush);
-        Set("Muted","#ABB6B5","#52645F", SystemColors.WindowTextBrush);
-        Set("Line","#363E40","#DDE6E2", SystemColors.ActiveBorderBrush);
-        Set("Wash","#25413B","#E0F5ED", SystemColors.ControlBrush);
-        Set("Accent","#68E7BC","#00735A", SystemColors.HotTrackBrush);
+        Set("Paper","#1B1E20", SystemColors.WindowBrush);
+        Set("Ink","#F0F3F4", SystemColors.WindowTextBrush);
+        Set("Muted","#ABB6B5", SystemColors.WindowTextBrush);
+        Set("Line","#363E40", SystemColors.ActiveBorderBrush);
+        Set("Wash","#293B36", SystemColors.ControlBrush);
+        Set("Accent","#83E8C3", SystemColors.HotTrackBrush);
+        Set("FolderColor","#549BFF", SystemColors.HotTrackBrush);
+        Set("Fade","#202A28", SystemColors.ControlBrush);
+        Resources["Selection"] = SystemParameters.HighContrast ? SystemColors.ControlBrush :
+            new LinearGradientBrush(((SolidColorBrush)Resources["Wash"]).Color,
+                ((SolidColorBrush)Resources["Fade"]).Color, 0);
     }
 
     void Scan()
@@ -191,7 +195,10 @@ sealed partial class Panel : Window, IDisposable
         Actions.Content = target == null ? "Actions   Tab" : "Back   Esc";
         Actions.Visibility = target == null && (rows.Length == 0 || rows[0].Kind == Kind.Answer)
             ? Visibility.Collapsed : Visibility.Visible;
-        if (Results.ItemsSource != rows) Results.ItemsSource = rows;
+        // Keep realized containers and icons when typing leaves the results unchanged.
+        if (Results.ItemsSource is Item[] current && current.AsSpan().SequenceEqual(rows))
+            rows = current;
+        else Results.ItemsSource = rows;
         Select(keep == null ? 0 : Math.Max(0, Array.FindIndex(rows, x => x.Path == keep)));
     }
     void Select(int index)

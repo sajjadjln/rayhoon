@@ -18,7 +18,7 @@ sealed record Item(string Name, string Path, Kind Kind = Kind.App, string Detail
     public bool IsFile => Kind is Kind.File or Kind.Folder;
     public bool IsApp => Kind is Kind.App or Kind.Packaged;
     public string Glyph => Kind switch {
-        Kind.Focus => "\uE708", Kind.Answer => "\uE8EF", Kind.Folder => "\uE8B7",
+        Kind.Focus => "\uE708", Kind.Answer => "\uE8EF", Kind.Folder => "\uE8D5",
         Kind.Action => "\uE72A", Kind.File => System.IO.Path.GetExtension(Path).ToLowerInvariant() switch {
             ".jpg" or ".jpeg" or ".png" or ".gif" or ".webp" => "\uEB9F",
             ".mp3" or ".flac" or ".wav" => "\uE8D6",
@@ -58,7 +58,7 @@ sealed class Ranking : SafeHandleZeroOrMinusOneIsInvalid
 
 sealed class Preferences
 {
-    public int Shortcut { get; set; }
+    public int Shortcut { get; set; } = 1;
     public List<string> Pins { get; set; } = [];
     public List<string> Recents { get; set; } = [];
     public Dictionary<string,string> Aliases { get; set; } = [];

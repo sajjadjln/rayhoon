@@ -63,6 +63,21 @@ sealed partial class Panel
             encoder.Frames.Add(BitmapFrame.Create(bitmap));
             using var stream = File.Create(Path.Combine(output, name + ".png"));
             encoder.Save(stream);
+            // Check the inner curve at a shallow angle, before any footer text.
+            var pixel = new byte[4];
+            foreach (int x in new[] { 0, bitmap.PixelWidth - 1 })
+            foreach (int y in new[] { 0, bitmap.PixelHeight - 1 })
+            {
+                int alpha = 0;
+                for (int i = 0; i <= 23; i++)
+                {
+                    bitmap.CopyPixels(new Int32Rect(Math.Abs(x - i), Math.Abs(y - Math.Min(i, 2)), 1, 1), pixel, 4, 0);
+                    Assert(pixel[3] + 1 >= alpha && (i != 0 || pixel[3] == 0), $"corner {x},{y} step {i}: {alpha} to {pixel[3]}");
+                    alpha = pixel[3];
+                }
+                Assert(alpha >= 254, "opaque panel interior");
+            }
+
         }
         apps = new[] { "Calendar", "Calculator", "Visual Studio Code", "Terminal", "Photos", "Settings" }
             .Select(name => new Item(name, name + ".lnk")).ToArray();
@@ -171,6 +186,10 @@ sealed partial class Panel
         var candidates = new FilePage(Enumerable.Range(0,256)
             .Select(i => new Item("Design " + i + ".pdf", "file" + i, Kind.File)).ToArray(), true);
         Assert(query.Rank(candidates).Rows.Length == 32, "top 32 cap");
+        var mixed = query.Rank(new FilePage([.. candidates.Rows, new Item("design", "exact"),
+            new Item("design.pdf", "stem"), new Item("other", "skip")], false));
+        Assert(mixed.Limited && mixed.Rows[0].Path == "exact" && mixed.Rows[1].Path == "stem"
+            && mixed.Rows.Skip(2).SequenceEqual(candidates.Rows.Take(30)), "stable tier order and cutoff");
         Checks.Time(report, "File ranking (256 candidates)", 500, _ => query.Rank(candidates));
         Checks.Time(report, "File fallback (7 fixtures)", 100, _ => FileSearch.Local(query, [root], null, CancellationToken.None));
         Assert(Catalog.Discover().Any(x => x.Name == "File Explorer"), "shell discovery");
