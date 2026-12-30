@@ -1,12 +1,20 @@
 # Rayhoon for macOS · 0.4.0
 
-A local Apple Silicon build targeting macOS 14 or later. Tested on macOS 15.6.1. Ad-hoc signed for local testing, without Developer ID or notarization.
+Requires Apple Silicon and macOS 14 or later. Tested on macOS 15.6.1. Ad-hoc signed for local testing, without Developer ID or notarization.
 
-Open dist/Rayhoon.app directly, or mount dist/Rayhoon-macOS-arm64.dmg and drag Rayhoon to Applications. Launch it once from Finder. A leaf appears in the menu bar. Rayhoon stays resident until you quit it from that menu. Login startup is disabled.
+## Install or update
+
+[Download the Mac ZIP](https://github.com/sajjadjln/rayhoon/releases/latest/download/Rayhoon-macOS-arm64.zip) and unzip it. Quit any running copy from the leaf menu, drag `Rayhoon.app` to Applications and open it from Finder. If macOS blocks the first launch, verify the ZIP against the SHA-256 on the [release page](https://github.com/sajjadjln/rayhoon/releases/latest). If you trust the download, look for **Open Anyway** in **System Settings → Privacy & Security**.
+
+Rayhoon stays in the menu bar until you quit it. Login startup is disabled.
+
+## Shortcuts
+
+To use **Command + Space**, open **System Settings → Keyboard → Keyboard Shortcuts → Spotlight** and change or disable **Show Spotlight search**. Then click the Rayhoon leaf in the menu bar and choose **Shortcut → ⌘Space**. Upgrades keep your saved shortcut.
 
 | Key | Action |
 | --- | --- |
-| Control + Option + Command + Y | Show or hide the panel |
+| Control + Option + Command + Y | Show or hide the panel (default) |
 | Command + Space | Optional global shortcut in the leaf menu. Free it in Spotlight or other launchers first. |
 | Command + F | Switch between apps and files, keeping the search text |
 | Up / Down | Select a result or action |

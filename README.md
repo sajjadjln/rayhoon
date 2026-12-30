@@ -5,7 +5,7 @@ Rayhoon is a keyboard launcher for Apple Silicon Macs and Windows 11 x64. Both a
 ## [Download the latest release](https://github.com/sajjadjln/rayhoon/releases/latest)
 
 - **Windows 11 x64** — [Download the portable ZIP](https://github.com/sajjadjln/rayhoon/releases/latest/download/Rayhoon-Windows-x64.zip), extract all files together and run `Rayhoon.exe`.
-- **macOS 14+ on Apple Silicon** — See the [Mac build instructions](macos/README.md#build-and-test).
+- **macOS 14+ on Apple Silicon** — [Download the Mac ZIP](https://github.com/sajjadjln/rayhoon/releases/latest/download/Rayhoon-macOS-arm64.zip), unzip it and drag `Rayhoon.app` to Applications.
 
 The Windows app is unsigned. Windows may warn you or block launch.
 
@@ -19,17 +19,11 @@ Upgrading keeps your saved shortcut. To switch, right-click the Rayhoon tray ico
 
 ## macOS
 
-Use macOS 14 or later, the Apple command line tools, and a Rust toolchain supporting the 2024 edition.
+Open Rayhoon from Applications. Press **Control + Option + Command + Y** to show or hide the launcher on a fresh install. To use **Command + Space**, first change Spotlight’s shortcut, then choose **Shortcut → ⌘Space** from the leaf menu. Rayhoon remembers your choice across upgrades.
 
-```sh
-cd macos
-bash build.sh
-open dist/Rayhoon.app
-```
+Press **Command + F** to search files, **Return** to open a result or **Command + Return** to reveal it in Finder.
 
-Open the launcher with **Control + Option + Command + Y**. Change the shortcut in the leaf menu. Press **Command + F** to switch to file search, or type `/files invoice .pdf`. Return opens a result, Command + Return reveals a file in Finder, and Tab shows actions.
-
-See the [macOS guide](macos/README.md) for aliases, pins, focus sessions, testing and local packaging. The build is ad-hoc signed for local use.
+The app is ad-hoc signed and unnotarized, so macOS may block it on first launch. See the [Mac guide](macos/README.md) for setup and build instructions.
 
 ## Project guide
 
