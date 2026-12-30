@@ -22,7 +22,7 @@ jobs:
           cargo test --manifest-path core/Cargo.toml --locked
           bash macos/build.sh
           cd macos/dist
-          lipo -verify_arch arm64 Rayhoon.app/Contents/MacOS/Rayhoon
+          lipo Rayhoon.app/Contents/MacOS/Rayhoon -verify_arch arm64
           Rayhoon.app/Contents/MacOS/Rayhoon --self-test
           ditto -c -k --keepParent Rayhoon.app Rayhoon-macOS-arm64.zip
           ditto -x -k Rayhoon-macOS-arm64.zip unpacked
